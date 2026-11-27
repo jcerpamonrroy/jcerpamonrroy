@@ -6,6 +6,8 @@ Trabajo muy cerca de los usuarios: hago discovery con entrevistas, datos de uso 
 
 📍 Madrid · 🇨🇱 Chile
 
+> 🏛️ **[Visita El Despacho de Javiera](https://jcerpamonrroy.github.io/despacho-de-javiera/)**: mi portafolio interactivo, una asesoría con cuatro departamentos construida con IA.
+
 ---
 
 #### Lo que encontrarás aquí

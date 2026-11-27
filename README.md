@@ -28,4 +28,4 @@ Trabajo muy cerca de los usuarios: hago discovery con entrevistas, datos de uso 
 
 ---
 
-💼 [LinkedIn](https://www.linkedin.com/in/jcerpamonrroy) · ✉️ jcerpamonrroy@gmail.com · 📄 [CV](https://drive.google.com/file/d/1xfT1s8l4CeIVJ3lkNnX9Zkrnf5B7W1v5/view?usp=sharing)
+💼 [LinkedIn](https://www.linkedin.com/in/jcerpamonrroy) · ✉️ jcerpamonrroy@gmail.com · 📄 [CV](https://drive.google.com/file/d/1I95b8M-NvD8q53LgpEhHY3RODcpIM2mj/view?usp=sharing)

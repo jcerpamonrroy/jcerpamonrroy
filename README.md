@@ -18,6 +18,7 @@ Trabajo muy cerca de los usuarios: hago discovery con entrevistas, datos de uso 
 | [marco-metricas-agentes-ia](https://github.com/jcerpamonrroy/marco-metricas-agentes-ia) | Cómo defino North Star, métricas de input, guardrails y evals para un agente de IA. |
 | [qa-multiagente-demo](https://github.com/jcerpamonrroy/qa-multiagente-demo) | Demo de un workflow de QA con tres agentes: prueban, diagnostican la causa raíz y redactan la tarea. |
 | [corrector-trabajos-grupales](https://github.com/jcerpamonrroy/corrector-trabajos-grupales) | Cómo pasé de un workflow en n8n a un agente que corrige trabajos con una pauta y una persona en el bucle. |
+| [skills-producto-ia](https://github.com/jcerpamonrroy/skills-producto-ia) | Las skills de Claude que uso a diario: regulación contable española, ciclo de producto y traducción técnica. |
 
 #### Cómo trabajo con IA
 

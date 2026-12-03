@@ -4,9 +4,7 @@ Product Owner de **Alegra Bot**, el agente de IA de [Alegra](https://www.alegra.
 
 Trabajo muy cerca de los usuarios: hago discovery con entrevistas, datos de uso y feedback de soporte, prototipo y valido con IA antes de construir, y mido después de cada lanzamiento para decidir qué escalar y qué corregir.
 
-📍 Madrid · 🇨🇱 Chile
-
-> 🏛️ **[Visita El Despacho de Javiera](https://jcerpamonrroy.github.io/despacho-de-javiera/)**: mi portafolio interactivo, una asesoría con cuatro departamentos construida con IA.
+📍 Madrid · España
 
 ---
 
@@ -14,7 +12,6 @@ Trabajo muy cerca de los usuarios: hago discovery con entrevistas, datos de uso 
 
 | Repo | Qué es |
 |---|---|
-| [despacho-de-javiera](https://github.com/jcerpamonrroy/despacho-de-javiera) | Portafolio interactivo construido con IA: una asesoría con cuatro departamentos para un puesto de Senior PM en contabilidad. |
 | [marco-metricas-agentes-ia](https://github.com/jcerpamonrroy/marco-metricas-agentes-ia) | Cómo defino North Star, métricas de input, guardrails y evals para un agente de IA. |
 | [qa-multiagente-demo](https://github.com/jcerpamonrroy/qa-multiagente-demo) | Demo de un workflow de QA con tres agentes: prueban, diagnostican la causa raíz y redactan la tarea. |
 | [corrector-trabajos-grupales](https://github.com/jcerpamonrroy/corrector-trabajos-grupales) | Cómo pasé de un workflow en n8n a un agente que corrige trabajos con una pauta y una persona en el bucle. |

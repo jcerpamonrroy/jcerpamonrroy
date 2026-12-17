@@ -1,8 +1,14 @@
 ### Hola, soy Javiera 👋
 
-Product Owner de **Alegra Bot**, el agente de IA de [Alegra](https://www.alegra.com): un SaaS de contabilidad, facturación, nómina y POS para pymes y autónomos en 8 países. Antes lideré el onboarding y la activación de todo el ecosistema.
+Construyo productos de IA para contabilidad. Soy Product Owner de **Alegra Bot**, el agente de IA de [Alegra](https://www.alegra.com), un SaaS de contabilidad, facturación, nómina y POS para pymes y despachos contables en 8 países. Con él, los usuarios piden en lenguaje natural que emita facturas, registre pagos, concilie bancos o genere reportes. Está activado en más de 35.000 empresas de Latinoamérica.
 
-Trabajo muy cerca de los usuarios: hago discovery con entrevistas, datos de uso y feedback de soporte, prototipo y valido con IA antes de construir, y mido después de cada lanzamiento para decidir qué escalar y qué corregir.
+**Cómo trabajo:**
+
+- **Del problema a la solución:** busco dónde pierden tiempo los usuarios con entrevistas, datos de uso y feedback de Soporte, y lo convierto en casos de uso y mockups. La solución final la defino con diseño e ingeniería.
+- **Medir para decidir:** uso trazas y datos de uso para elegir qué escalar y qué corregir.
+- **Construir con IA:** creo mis propios agentes y automatizaciones, como el QA multiagente que prueba Alegra Bot cada día.
+
+Antes lideré el onboarding y la activación de usuarios en esos 8 países.
 
 📍 Madrid · España
 
@@ -12,16 +18,16 @@ Trabajo muy cerca de los usuarios: hago discovery con entrevistas, datos de uso 
 
 | Repo | Qué es |
 |---|---|
-| [marco-metricas-agentes-ia](https://github.com/jcerpamonrroy/marco-metricas-agentes-ia) | Cómo defino North Star, métricas de input, guardrails y evals para un agente de IA. |
-| [qa-multiagente-demo](https://github.com/jcerpamonrroy/qa-multiagente-demo) | Demo de un workflow de QA con tres agentes: prueban, diagnostican la causa raíz y redactan la tarea. |
-| [corrector-trabajos-grupales](https://github.com/jcerpamonrroy/corrector-trabajos-grupales) | Cómo pasé de un workflow en n8n a un agente que corrige trabajos con una pauta y una persona en el bucle. |
+| [marco-metricas-agentes-ia](https://github.com/jcerpamonrroy/marco-metricas-agentes-ia) | Plantilla con North Star, métricas de input, guardrails y evals para un agente de IA. |
+| [qa-multiagente-demo](https://github.com/jcerpamonrroy/qa-multiagente-demo) | Demo en Python con tres agentes que prueban un producto de IA, diagnostican la causa raíz de cada fallo y redactan la tarea. |
+| [corrector-trabajos-grupales](https://github.com/jcerpamonrroy/corrector-trabajos-grupales) | Asistente que contrasta trabajos grupales con la pauta del curso y redacta un borrador de feedback, con revisión humana. Nació en n8n y ahora es una skill de Claude. |
 | [skills-producto-ia](https://github.com/jcerpamonrroy/skills-producto-ia) | Las skills de Claude que uso a diario: regulación contable española, ciclo de producto y traducción técnica. |
 
-#### Cómo trabajo con IA
+#### Herramientas
 
-**Producto de IA y agentes:** flujos multiagente · QA automatizado de agentes · observabilidad y trazas · evals · análisis de causa raíz · Arize Phoenix
-**Para prototipar y automatizar:** Claude · Claude Code · Claude Design · Cursor · Gemini CLI · Grok · Opencode
-**Data:** Amplitude · Clarity · A/B testing · R
+- **Construir y automatizar con IA:** Claude · Claude Code · Claude Design · Claude skills · Cursor · n8n · Gemini CLI · Grok · Opencode
+- **Producto de IA:** agentes · integraciones MCP · tools y skills · análisis de trazas (Arize Phoenix) · workflows multiagente · métricas y guardrails
+- **Producto y datos:** discovery · investigación de usuarios · mockups · A/B testing · análisis de funnel y de causa raíz · Amplitude · Clarity · R
 
 ---
 
